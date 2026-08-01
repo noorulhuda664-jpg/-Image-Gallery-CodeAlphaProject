@@ -2,7 +2,7 @@
 
 A sleek, responsive, and accessible web application built to showcase curated imagery with fluid interactions, dynamic filtering, and lightbox viewing. Developed as part of the **CodeAlpha** Frontend Internship program.
 
-🔗 **[Live Demo](https://noorulhuda664-jpg.github.io/-Image-Gallery-CodeAlphaProject/)** | 📂 **[Repository](https://github.com/noorulhuda664-jpg/-Image-Gallery-CodeAlphaProject)**
+🔗 **[Live Demo](https://noorulhuda664-jpg.github.io/Image-Gallery-Project/)** | 📂 **[Repository](https://github.com/noorulhuda664-jpg/-Image-Gallery-CodeAlphaProject)**
 
 ---
 
